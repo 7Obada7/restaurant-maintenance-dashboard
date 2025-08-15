@@ -1,6 +1,6 @@
 # Restaurant Maintenance Dashboard 🍽️
 
-A full-stack web application designed to help restaurants manage their digital menu, dashboard, and operations — developed as part of my final university project.
+A full-stack web application designed to help restaurants manage their digital menu, dashboard, and operations — developed as part of my university projects.
 
 ---
 
